@@ -1,0 +1,43 @@
+.main-header {
+    background-color: var(--color-background);
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+    position: sticky;
+    top: 0;
+    z-index: 100;
+  }
+  
+  .navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    height: 70px;
+  }
+  
+  .logo a {
+    font-size: 1.5rem;
+    color: var(--color-primary);
+    text-decoration: none;
+  }
+  
+  .nav-list {
+    display: flex;
+    gap: var(--space-md);
+  }
+  
+  .nav-list a {
+    font-weight: 500;
+    color: var(--color-text-main);
+    transition: color var(--transition-fast);
+  }
+  
+  .nav-list a:hover {
+    color: var(--color-primary);
+  }
+  
+  /* Enkel mobil-anpassning för menyn */
+  @media (max-width: 768px) {
+    .nav-list {
+      gap: var(--space-sm);
+      font-size: 0.9rem;
+    }
+  }

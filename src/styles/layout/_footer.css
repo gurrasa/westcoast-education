@@ -1,0 +1,8 @@
+.main-footer {
+    background-color: var(--color-secondary);
+    padding: var(--space-lg) 0;
+    border-top: 1px solid var(--color-border);
+    margin-top: auto; /* Trycker footern till botten tack vare flexbox på body */
+    text-align: center;
+    color: var(--color-text-muted);
+  }

@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="sv">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Logga in / Skapa konto | WestCoast Education</title>
+  <link rel="stylesheet" href="src/styles/main.css">
+  <script type="module" src="src/scripts/main.js" defer></script>
+</head>
+<body>
+  
+  <header class="main-header">
+    <div class="container navbar">
+      <div class="logo"><a href="index.html"><strong>WestCoast Education</strong></a></div>
+    </div>
+  </header>
+
+  
+  <main class="page-center-layout">
+    <div style="width: 100%; max-width: 450px;">
+      
+      <!-- Inloggningskortet -->
+      <div class="card" id="login-card">
+          <h1 class="text-center" style="margin-bottom: var(--space-lg);">Logga in</h1>
+          
+          <form id="login-form">
+            <div class="form-group">
+              <label for="login-email">E-postadress</label>
+              <input type="email" id="login-email" class="form-control" required>
+            </div>
+            <div class="form-group">
+              <label for="login-password">Lösenord</label>
+              <input type="password" id="login-password" class="form-control" required>
+            </div>
+            <button type="submit" class="btn btn-primary" style="width: 100%;">Logga in</button>
+          </form>
+          
+          <p class="text-center" style="margin-top: var(--space-md);">
+            Har du inget konto? <a href="#" id="show-register" style="color: var(--color-primary); text-decoration: underline;">Skapa ett här</a>
+          </p>
+      </div>
+  
+      <!-- Registreringskortet -->
+      <div class="card" id="register-card" style="display: none;">
+        <h1 class="text-center" style="margin-bottom: var(--space-lg);">Skapa konto</h1>
+        
+        <form id="register-form">
+          <div class="form-group">
+            <label for="reg-name">Fullständigt namn</label>
+            <input type="text" id="reg-name" class="form-control" required>
+          </div>
+          <div class="form-group">
+            <label for="reg-email">E-postadress</label>
+            <input type="email" id="reg-email" class="form-control" required>
+          </div>
+          <div class="form-group">
+            <label for="reg-password">Valt lösenord</label>
+            <input type="password" id="reg-password" class="form-control" required>
+          </div>
+          <button type="submit" class="btn btn-primary" style="width: 100%;">Skapa konto och fortsätt</button>
+        </form>
+        
+        <p class="text-center" style="margin-top: var(--space-md);">
+          Har du redan ett konto? <a href="#" id="show-login" style="color: var(--color-primary); text-decoration: underline;">Logga in här</a>
+        </p>
+      </div>
+
+    </div>
+  </main>
+
+  <footer class="main-footer" id="main-footer">
+    <div class="container" style="display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap;">
+      <p>&copy; 2026 WestCoast Education. Alla rättigheter förbehållna.</p>
+    </div>
+  </footer>
+
+</body>
+</html>

@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="sv">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Boka kurs | WestCoast Education</title>
+  <link rel="stylesheet" href="src/styles/main.css">
+  <script type="module" src="src/scripts/main.js" defer></script>
+</head>
+<body>
+  
+  <header class="main-header">
+    <div class="container navbar">
+      <div class="logo"><a href="index.html"><strong>WestCoast Education</strong></a></div>
+      <nav><ul class="nav-list"><li><a href="index.html">Avbryt</a></li></ul></nav>
+    </div>
+  </header>
+
+  <main class="page-center-layout">
+    <div class="card" style="max-width: 600px; width: 100%;">
+      <h1 class="text-center" style="margin-bottom: var(--space-sm);">Slutför bokning</h1>
+      <p class="text-center" style="margin-bottom: var(--space-lg); color: var(--color-text-muted);">
+        Formuläret är förifyllt baserat på din inloggning.
+      </p>
+
+      <form id="booking-form">
+        <div class="form-group">
+          <label for="customer-name">Fullständigt namn *</label>
+          <input type="text" id="customer-name" class="form-control" required>
+        </div>
+        <div class="form-group">
+          <label for="customer-email">E-postadress *</label>
+          <input type="email" id="customer-email" class="form-control" required>
+        </div>
+        <div class="form-group">
+          <label for="customer-phone">Mobilnummer *</label>
+          <input type="tel" id="customer-phone" class="form-control" required>
+        </div>
+        <div class="form-group">
+          <label for="billing-address">Faktureringsadress *</label>
+          <textarea id="billing-address" class="form-control" rows="3" required></textarea>
+        </div>
+        <button type="submit" class="btn btn-primary mt-1" style="width: 100%;">Bekräfta Bokning</button>
+      </form>
+    </div>
+  </main>
+
+</body>
+</html>

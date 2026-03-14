@@ -1,0 +1,62 @@
+/* Container - håller innehållet centrerat med maxbredd */
+.container {
+    width: 100%;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 var(--space-md);
+  }
+  
+  /* Base sections */
+  section {
+    padding: var(--space-xl) 0;
+  }
+  
+  .section-title {
+    margin-bottom: var(--space-lg);
+    font-size: 2rem;
+    color: var(--color-primary-dark);
+  }
+  
+  /* Responsivt CSS Grid för kurskort (Mobile First: 1 kolumn) */
+  .course-grid {
+    display: grid;
+    gap: var(--space-lg);
+    grid-template-columns: 1fr;
+  }
+  
+  /* Tablet: 2 kolumner */
+  @media (min-width: 768px) {
+    .course-grid {
+      grid-template-columns: repeat(2, 1fr);
+    }
+  }
+  
+  /* Desktop: 3 kolumner */
+  @media (min-width: 1024px) {
+    .course-grid {
+      grid-template-columns: repeat(3, 1fr);
+    }
+  }
+
+  /* Tillägg i slutet av _grid.css */
+@media (min-width: 768px) {
+  #course-details-container > div {
+    grid-template-columns: 2fr 1fr; /* Huvudinnehåll tar 2/3, sidebar 1/3 */
+  }
+}
+
+/* Centrerar ett kort perfekt på skärmen (t.ex för Login/Bokning) */
+.page-center-layout {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: calc(100vh - 150px); /* Skärmhöjd minus header/footer */
+  padding: var(--space-lg) var(--space-md);
+}
+
+/* Begränsar kortets bredd inuti en center-layout */
+.page-center-layout > .card {
+  width: 100%;
+  max-width: 450px; /* Perfekt bredd för login/skapa konto */
+  margin: 0 auto;
+}

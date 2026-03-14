@@ -1,0 +1,49 @@
+/* src/styles/main.css */
+@import 'base/_variables.css';
+@import 'base/_reset.css';
+
+@import 'layout/_grid.css';
+@import 'layout/_header.css';
+@import 'layout/_footer.css';
+
+@import 'components/_buttons.css';
+@import 'components/_cards.css';
+@import 'components/_forms.css'; 
+
+/* Tillfällig hero-styling bara för startsidan (kan brytas ut i en egen fil senare) */
+/* --- HERO SEKTION (Startsidan) --- */
+.hero {
+  background: 
+    linear-gradient(rgba(0, 30, 80, 0.75), rgba(0, 30, 80, 0.85)),
+    url('https://images.unsplash.com/photo-1513258496099-48168024aec0?q=80&w=2670&auto=format&fit=crop') center/cover no-repeat;
+  
+  text-align: center;
+  padding: 100px 0; /* Ger lite mer höjd ifall du vill, annars samma som innan */
+  color: white; /* Hela sektionen blir vit framför bilden */
+  position: relative;
+}
+
+.hero-content h1 {
+  font-size: 3rem;
+  margin-bottom: var(--space-md);
+  color: white; /* Skriv över din tidigare "primary-dark" färg för rubriken */
+  text-shadow: 0 2px 4px rgba(0,0,0,0.3); /* Snygg skugga bakom rubriken */
+}
+
+.hero-content p {
+  font-size: 1.25rem;
+  color: rgba(255, 255, 255, 0.9); /* Ljusgrå/vitt istället för mörkt */
+  margin-bottom: var(--space-lg);
+  max-width: 650px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+/* Uppdatera Hero-knappen lite extra */
+.hero .btn-primary {
+  padding: 1rem 2rem;
+  font-size: 1.1rem;
+  border-radius: 30px; /* Runda knappar är moderna */
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}

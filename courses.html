@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="sv">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Alla Kurser | WestCoast Education</title>
+  <link rel="stylesheet" href="src/styles/main.css">
+  <script type="module" src="src/scripts/main.js" defer></script>
+</head>
+<body>
+  
+  <header class="main-header">
+    <div class="container navbar">
+      <div class="logo"><a href="index.html"><strong>WestCoast Education</strong></a></div>
+      <nav aria-label="Huvudmeny">
+        <ul class="nav-list">
+          <li><a href="index.html">Hem</a></li>
+          <li><a href="courses.html">Kurser</a></li>
+          <li><a href="auth.html">Logga in</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container" style="padding-top: var(--space-xl); padding-bottom: var(--space-xl);">
+    
+    <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: var(--space-lg); flex-wrap: wrap; gap: var(--space-md);">
+      <h1 class="section-title" style="margin-bottom: 0;">Utforska våra kurser</h1>
+      
+      <!-- Sök och Filter -->
+      <form id="course-filter-form" style="display: flex; gap: var(--space-sm); align-items: center;">
+        <input type="text" id="search-input" class="form-control" placeholder="Sök kurs..." style="width: auto;">
+        <select id="category-filter" class="form-control" style="width: auto;">
+          <option value="all">Alla kategorier</option>
+          <option value="Frontend">Frontend</option>
+          <option value="Programmering">Programmering</option>
+          <option value="Backend">Backend</option>
+          <option value="Design">Design</option>
+          <option value="Verktyg">Verktyg</option>
+        </select>
+      </form>
+    </div>
+
+    <!-- Grid där alla kurser ritas ut via JavaScript -->
+    <div class="course-grid" id="all-courses-container">
+      <p>Laddar kurser...</p>
+    </div>
+
+  </main>
+
+  <footer class="main-footer" id="main-footer">
+    <div class="container" style="display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap;">
+      <p>&copy; 2026 WestCoast Education. Alla rättigheter förbehållna.</p>
+      
+      <!-- Tillgång till administrationsverktyg -->
+      <a href="admin-login.html" style="font-size: 0.85rem; color: var(--color-text-muted); text-decoration: underline;">
+        Administratör
+      </a>
+    </div>
+  </footer>
+
+</body>
+</html>

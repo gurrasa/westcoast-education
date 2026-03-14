@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="sv">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Kursdetaljer | WestCoast Education</title>
+  <link rel="stylesheet" href="src/styles/main.css">
+  <script type="module" src="src/scripts/main.js" defer></script>
+</head>
+<body>
+  
+  <header class="main-header">
+    <div class="container navbar">
+      <div class="logo"><a href="index.html"><strong>WestCoast Education</strong></a></div>
+      <nav><ul class="nav-list">
+        <li><a href="index.html">Hem</a></li>
+        <li><a href="courses.html">Kurser</a></li>
+        <li><a href="auth.html">Logga in</a></li>
+      </ul></nav>
+    </div>
+  </header>
+
+  <main class="container" id="course-details-container" style="padding-top: var(--space-lg); padding-bottom: var(--space-xl);">
+    
+    <div style="display: grid; grid-template-columns: 1fr; gap: var(--space-lg); margin-top: var(--space-md);">
+      
+      <!-- Huvudinnehåll -->
+      <article>
+        <img id="course-image" src="https://via.placeholder.com/800x400" alt="Kursbild" style="width: 100%; border-radius: var(--radius-md); margin-bottom: var(--space-md);">
+        
+        <span id="course-number" class="course-badge">WCE-101</span>
+        <h1 id="course-title" class="section-title" style="margin-bottom: var(--space-xs);">HTML & CSS Grundkurs</h1>
+        
+        <div style="display: flex; gap: var(--space-md); color: var(--color-text-muted); margin-bottom: var(--space-lg);">
+          <span id="course-days"><strong>Längd:</strong> 3 dagar</span>
+          <span id="course-availability"><strong>Tillgänglighet:</strong> Klassrum & Distans</span>
+        </div>
+
+        <h3>Kursbeskrivning</h3>
+        <p id="course-description" style="margin-top: var(--space-sm);">Lär dig bygga moderna, responsiva och tillgängliga webbplatser från grunden.</p>
+        
+        <h3 style="margin-top: var(--space-lg);">Planerade datum</h3>
+        <ul id="course-dates" style="margin-top: var(--space-sm); list-style: disc; margin-left: var(--space-md);">
+          <li>15 Oktober 2024 - Klassrum (Göteborg)</li>
+          <li>10 November 2024 - Distans</li>
+        </ul>
+      </article>
+
+      <!-- Bokningswidget -->
+      <aside>
+        <div class="card" style="position: sticky; top: 100px;">
+          <h3>Boka denna kurs</h3>
+          <p style="margin: var(--space-md) 0;">Säkra din plats idag. Du skapar konto i nästa steg.</p>
+          <form id="course-booking-form">
+            <input type="hidden" name="courseId" value="WCE-101">
+            <div class="form-group">
+              <label for="booking-type">Välj format</label>
+              <select id="booking-type" name="type" class="form-control" required>
+                <option value="klassrum">Klassrum</option>
+                <option value="distans">Distans</option>
+              </select>
+            </div>
+            <button type="submit" class="btn btn-primary" style="width: 100%;">Gå till bokning</button>
+          </form>
+        </div>
+      </aside>
+
+    </div>
+  </main>
+</body>
+</html>

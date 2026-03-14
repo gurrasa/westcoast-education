@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="sv">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Admin Logga in | WestCoast Education</title>
+  <link rel="stylesheet" href="src/styles/main.css">
+  <script type="module" src="src/scripts/main.js" defer></script>
+</head>
+<body>
+  <header class="main-header">
+    <div class="container navbar">
+      <div class="logo"><a href="index.html"><strong>WestCoast Education</strong></a></div>
+      <nav><ul class="nav-list"><li><a href="index.html">Till startsidan</a></li></ul></nav>
+    </div>
+  </header>
+
+  <main class="page-center-layout">
+    <div class="card" style="width: 100%; max-width: 400px;">
+      <h1 class="text-center" style="margin-bottom: var(--space-lg);">Admin Access</h1>
+      <form id="admin-login-form">
+        <div class="form-group">
+          <label for="admin-user">Användarnamn</label>
+          <input type="text" id="admin-user" class="form-control" required>
+        </div>
+        <div class="form-group">
+          <label for="admin-pass">Lösenord</label>
+          <input type="password" id="admin-pass" class="form-control" required>
+        </div>
+        <button type="submit" class="btn btn-primary" style="width: 100%;">Gå till Dashboard</button>
+      </form>
+    </div>
+  </main>
+</body>
+</html>

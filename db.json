@@ -1,0 +1,202 @@
+{
+  "courses": [
+    {
+      "id": "WCE-101",
+      "title": "HTML & CSS Grundkurs",
+      "days": 3,
+      "type": "Klassrum & Distans",
+      "category": "Frontend",
+      "image": "https://images.unsplash.com/photo-1542831371-29b0f74f9713?auto=format&fit=crop&q=80&w=800",
+      "dates": [
+        "15 Okt 2024",
+        "10 Nov 2024"
+      ],
+      "description": "Lär dig bygga moderna och responsiva webbplatser från grunden."
+    },
+    {
+      "id": "WCE-102",
+      "title": "JavaScript för Nybörjare",
+      "days": 5,
+      "type": "Distans",
+      "category": "Programmering",
+      "image": "https://images.unsplash.com/photo-1555099962-4199c345e5dd?auto=format&fit=crop&q=80&w=800",
+      "dates": [
+        "20 Okt 2024",
+        "05 Dec 2024"
+      ],
+      "description": "Skapa interaktiva webbapplikationer med JavaScript."
+    },
+    {
+      "id": "WCE-103",
+      "title": "React JS Foundation",
+      "days": 4,
+      "type": "Klassrum",
+      "category": "Frontend",
+      "image": "https://images.unsplash.com/photo-1633356122544-f134324a6cee?auto=format&fit=crop&q=80&w=800",
+      "dates": [
+        "01 Nov 2024",
+        "15 Dec 2024"
+      ],
+      "description": "Bygg snabba och moderna Single Page Applications med React och Hooks."
+    },
+    {
+      "id": "WCE-104",
+      "title": "TypeScript Masterclass",
+      "days": 3,
+      "type": "Distans",
+      "category": "Frontend",
+      "image": "https://images.unsplash.com/photo-1516116216624-53e697fedbea?auto=format&fit=crop&q=80&w=800",
+      "dates": [
+        "10 Jan 2025"
+      ],
+      "description": "Skriv säkrare och mer skalbar kod med stark typning i TypeScript."
+    },
+    {
+      "id": "WCE-201",
+      "title": "Node.js & Express",
+      "days": 5,
+      "type": "Klassrum & Distans",
+      "category": "Backend",
+      "image": "https://images.unsplash.com/photo-1618401471353-b98afee0b2eb?auto=format&fit=crop&q=80&w=800",
+      "dates": [
+        "12 Nov 2024",
+        "20 Jan 2025"
+      ],
+      "description": "Lär dig bygga egna REST API:er och servrar med JavaScript på backend."
+    },
+    {
+      "id": "WCE-202",
+      "title": "Python för Data Science",
+      "days": 5,
+      "type": "Distans",
+      "category": "Programmering",
+      "image": "https://images.unsplash.com/photo-1526379095098-d400fd0bf935?auto=format&fit=crop&q=80&w=800",
+      "dates": [
+        "05 Dec 2024"
+      ],
+      "description": "En introduktion till Python med fokus på dataanalys och AI-verktyg."
+    },
+    {
+      "id": "WCE-203",
+      "title": "C# och .NET Core",
+      "days": 5,
+      "type": "Klassrum",
+      "category": "Backend",
+      "image": "https://images.unsplash.com/photo-1517694712202-14dd9538aa97?auto=format&fit=crop&q=80&w=800",
+      "dates": [
+        "22 Nov 2024",
+        "15 Feb 2025"
+      ],
+      "description": "Skapa robusta enterprise-system med Microsofts populära ramverk."
+    },
+    {
+      "id": "WCE-301",
+      "title": "UX/UI Design för Utvecklare",
+      "days": 2,
+      "type": "Klassrum & Distans",
+      "category": "Design",
+      "image": "https://images.unsplash.com/photo-1561070791-2526d30994b5?auto=format&fit=crop&q=80&w=800",
+      "dates": [
+        "08 Okt 2024"
+      ],
+      "description": "Förstå användarna och designa gränssnitt i Figma som utvecklare faktiskt kan bygga."
+    },
+    {
+      "id": "WCE-401",
+      "title": "Databaser & SQL",
+      "days": 3,
+      "type": "Distans",
+      "category": "Backend",
+      "image": "https://images.unsplash.com/photo-1544383835-bda2bc66a55d?auto=format&fit=crop&q=80&w=800",
+      "dates": [
+        "25 Okt 2024"
+      ],
+      "description": "Lär dig designa relationsdatabaser och skriva effektiva SQL-frågor."
+    },
+    {
+      "id": "WCE-105",
+      "title": "Avancerad CSS & SCSS",
+      "days": 2,
+      "type": "Klassrum",
+      "category": "Frontend",
+      "image": "https://images.unsplash.com/photo-1507721999472-8ed4421c4af2?auto=format&fit=crop&q=80&w=800",
+      "dates": [
+        "19 Nov 2024"
+      ],
+      "description": "Bemästra Grid, Flexbox, animationer och arkitektur för stora stilmallar."
+    },
+    {
+      "id": "WCE-501",
+      "title": "Git & GitHub Crash Course",
+      "days": 1,
+      "type": "Distans",
+      "category": "Verktyg",
+      "image": "https://images.unsplash.com/photo-1618401479427-c8ef9465fbe1?auto=format&fit=crop&q=80&w=800",
+      "dates": [
+        "30 Okt 2024"
+      ],
+      "description": "Sluta vara rädd för terminalen. Lär dig versionhantering på riktigt."
+    },
+    {
+      "id": "WCE-106",
+      "title": "Vue.js från Grunden",
+      "days": 4,
+      "type": "Klassrum & Distans",
+      "category": "Frontend",
+      "image": "https://images.unsplash.com/photo-1551288049-bebda4e38f71?auto=format&fit=crop&q=80&w=800",
+      "dates": [
+        "02 Dec 2024"
+      ],
+      "description": "Ett av de mest populära JS-ramverken. Lätt att lära sig, kraftfullt att använda."
+    }
+  ],
+
+
+  "bookings": [
+    {
+      "id": "9cf1",
+      "courseId": "Okänd kurs",
+      "type": "Klassrum",
+      "userId": "1",
+      "name": "Test Person",
+      "email": "test@test.se",
+      "phone": "0701234567",
+      "address": "Testgatan 1",
+      "status": "Bekräftad",
+      "date": "2026-03-09T11:24:48.628Z"
+    },
+    {
+      "id": "484d",
+      "courseId": "WCE-102",
+      "type": "klassrum",
+      "userId": "bc4a",
+      "name": "Gustav",
+      "email": "gustav@hotmail.com",
+      "phone": "0700390000",
+      "address": "vattengatan",
+      "status": "Bekräftad",
+      "date": "2026-03-14T17:25:22.357Z"
+    }
+  ],
+
+
+  "users": [
+    {
+      "id": "1",
+      "email": "test@test.se",
+      "password": "123",
+      "name": "Test Person",
+      "phone": "0701234567",
+      "address": "Testgatan 1"
+    },
+    {
+      "id": "2",
+      "email": "admin",
+      "password": "123",
+      "name": "Administratör",
+      "phone": "0700000000",
+      "address": "Adminvägen 1"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
